@@ -8,3 +8,4 @@ ___
 ## Коллекция запросов 
 - [Swagger Petstore.postman_collection.json](./Swagger%20Petstore.postman_collection.json)
 - [Swagger Petstore.postman_environment.json](./Swagger%20Petstore.postman_environment.json)
+ 
